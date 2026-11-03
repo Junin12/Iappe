@@ -68,8 +68,8 @@ if ($action === 'script') {
     $promo = (float)($p['precoPromo'] ?? 0);
     $dados = 'Peça: ' . s($p['nome'] ?? '', 60) . '. Tipo: ' . s($p['tipo'] ?? '', 20) . '. Banho: ' . s($p['banho'] ?? '', 20)
         . ($p['milesimos'] ?? null ? ', ' . (int)$p['milesimos'] . ' milésimos' : '') . '. Pedra: ' . s($p['pedra'] ?? '', 20)
-        . '. Preço: R$ ' . number_format($promo > 0 && $promo < $preco ? $promo : $preco, 2, ',', '.')
-        . ($promo > 0 && $promo < $preco ? ' (de R$ ' . number_format($preco, 2, ',', '.') . ')' : '')
+        . ($preco > 0 ? '. Preço: R$ ' . number_format($promo > 0 && $promo < $preco ? $promo : $preco, 2, ',', '.') : '. Sem preço informado (não cite preço)')
+        . ($preco > 0 && $promo > 0 && $promo < $preco ? ' (de R$ ' . number_format($preco, 2, ',', '.') . ')' : '')
         . '. Observações: ' . s($p['obs'] ?? '', 300);
     $prompt = "$dados\n\nFormato do vídeo: " . s($f['nome'] ?? '', 40) . "\nCenas:\n$listaCenas\n"
         . "Crie: 3 ganchos diferentes para os 3 primeiros segundos (máx. 8 palavras cada, aparecem escritos na tela); "

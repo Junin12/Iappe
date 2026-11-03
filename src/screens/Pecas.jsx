@@ -177,7 +177,6 @@ export function PecaForm({ initial, onDone }) {
     const preco = parseFloat(String(f.preco).replace(',', '.'));
     const promo = parseFloat(String(f.precoPromo).replace(',', '.'));
     if (!f.nome.trim()) return notify('Dê um nome para a peça', 'err');
-    if (!(preco > 0)) return notify('Informe o preço', 'err');
     let fotoId = initial?.fotoId || null;
     if (foto) {
       if (fotoId) await delBlob(fotoId);
@@ -187,8 +186,8 @@ export function PecaForm({ initial, onDone }) {
       ...initial,
       ...f,
       nome: f.nome.trim(),
-      preco,
-      precoPromo: promo > 0 && promo < preco ? promo : null,
+      preco: preco > 0 ? preco : null, // preço é opcional
+      precoPromo: preco > 0 && promo > 0 && promo < preco ? promo : null,
       milesimos: parseInt(f.milesimos, 10) || null,
       estoque: parseInt(f.estoque, 10) || 0,
       link: f.link.trim(),
@@ -246,8 +245,8 @@ export function PecaForm({ initial, onDone }) {
 
       <div class="grid2">
         <label class="field">
-          <span>Preço (R$)</span>
-          <input class="input" inputMode="decimal" value={f.preco} onInput={set('preco')} placeholder="89,90" required />
+          <span>Preço (R$, opcional)</span>
+          <input class="input" inputMode="decimal" value={f.preco} onInput={set('preco')} placeholder="89,90" />
         </label>
         <label class="field">
           <span>Promoção (opcional)</span>

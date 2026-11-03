@@ -132,7 +132,7 @@ export function PecaFoto({ peca, size = 22 }) {
 }
 
 export function Price({ peca }) {
-  if (!peca) return null;
+  if (!peca || !(peca.preco > 0)) return null; // peça sem preço: não mostra "R$ 0,00"
   const promo = peca.precoPromo && peca.precoPromo < peca.preco;
   return (
     <span class="price">
