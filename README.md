@@ -56,3 +56,15 @@ O servidor limita o uso diário por IP para proteger a cota.
 - `api/link.php`: lê um post público do TikTok/Instagram (só esses sites, com limite diário). Não usa a chave.
 - `api/vitrine.php` + `loja.php`: guarda e mostra a vitrine. Os dados ficam em `~/glowstudio-data/vitrines/`
   (fora do `public_html`); só o aparelho que criou a vitrine (token) altera ou apaga.
+
+<!-- manutencao:inicio -->
+## Manutenção (resumo)
+
+> Resumo para manter o app. Atualizado em 14/11/2026. Visão de todos os apps: https://wiapps.com.br/documentacao/ (com senha).
+
+- **O que faz:** Estúdio de bolso para vídeos de semijoias sem mostrar o rosto (PWA para iPhone e Android).
+- **No ar:** https://wiapps.com.br/glowstudio/
+- **Rodar no PC:** npm test (vitest) · npm run build · Dev server: config "glowstudio"
+- **Publicar:** Sozinho: push no main → CI testa, compila e envia dist/ por FTPS (conta FTP presa à pasta glowstudio).
+- **Chaves e senhas:** Publicação: conta FTP presa à pasta glowstudio, nos secrets do GitHub (Settings › Secrets › Actions). Chave do Gemini: no arquivo glowstudio-config.php do servidor, fora do public_html (ver a seção IA acima); nunca no repositório. Nunca coloque o valor de uma chave neste arquivo.
+<!-- manutencao:fim -->
