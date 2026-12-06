@@ -1,9 +1,9 @@
 // Offline: a página sempre tenta a rede primeiro (para receber atualizações);
 // os arquivos com hash no nome (assets/) nunca mudam, então vêm do cache.
-const CACHE = 'glowstudio-v3';
+const CACHE = 'glowstudio-v4';
 
 self.addEventListener('install', (e) => {
-  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(['./', './manifest.webmanifest', './icons/icon-192.png'])));
+  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(['./', './manifest.webmanifest', './icons/icon-192.png', './privacidade.html'])));
   self.skipWaiting();
 });
 

@@ -1,0 +1,40 @@
+{
+  "packageId": "br.com.wiapps.glowstudio",
+  "host": "wiapps.com.br",
+  "name": "GlowStudio",
+  "launcherName": "GlowStudio",
+  "display": "standalone",
+  "orientation": "portrait",
+  "themeColor": "#0B0B0F",
+  "themeColorDark": "#0B0B0F",
+  "navigationColor": "#0B0B0F",
+  "navigationColorDark": "#0B0B0F",
+  "navigationDividerColor": "#0B0B0F",
+  "navigationDividerColorDark": "#0B0B0F",
+  "backgroundColor": "#0B0B0F",
+  "enableNotifications": false,
+  "startUrl": "/glowstudio/",
+  "iconUrl": "https://wiapps.com.br/glowstudio/icons/icon-512.png",
+  "maskableIconUrl": "https://wiapps.com.br/glowstudio/icons/icon-maskable-512.png",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "path": "./android.keystore",
+    "alias": "android"
+  },
+  "appVersionName": "1.0.0",
+  "appVersionCode": 1,
+  "shortcuts": [],
+  "generatorApp": "bubblewrap-cli",
+  "webManifestUrl": "https://wiapps.com.br/glowstudio/manifest.webmanifest",
+  "fallbackType": "customtabs",
+  "features": {},
+  "alphaDependencies": {
+    "enabled": false
+  },
+  "enableSiteSettingsShortcut": true,
+  "isChromeOSOnly": false,
+  "isMetaQuest": false,
+  "fullScopeUrl": "https://wiapps.com.br/glowstudio/",
+  "minSdkVersion": 21,
+  "orientationLock": true
+}
