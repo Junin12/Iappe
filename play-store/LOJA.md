@@ -27,3 +27,14 @@ Funciona sem cadastro. As peças e os vídeos ficam no seu celular, com backup e
 ## Cuidados
 - O nome do repositório (Iappe) é diferente do nome do app (GlowStudio): use GlowStudio em tudo na loja.
 - Não use a marca TikTok no ícone nem nas capturas; no texto, só para dizer onde o vídeo é postado.
+
+## Imagens prontas para a ficha
+- `play-store/capturas/`: 6 capturas de celular 1080×1920 (JPEG), feitas com dados de exemplo, nunca com dados reais: 1-inicio.jpg, 2-pecas.jpg, 3-criar.jpg, 4-agenda.jpg, 5-resultados.jpg, 6-ferramentas.jpg.
+- `play-store/destaque-1024x500.png`: imagem de destaque.
+- Ícone 512: o mesmo PNG do app.
+- A frase do destaque evita citar TikTok: a Play recusa marca de terceiros na arte.
+
+## Imagens prontas para a ficha
+- `play-store/capturas/`: 6 capturas de celular 1080×1920 (JPEG), feitas com dados de exemplo: 1-inicio.jpg, 2-pecas.jpg, 3-criar.jpg, 4-agenda.jpg, 5-resultados.jpg, 6-ferramentas.jpg.
+- `play-store/destaque-1024x500.png`: imagem de destaque.
+- A frase do destaque evita citar TikTok: a Play recusa marca de terceiros na arte.
