@@ -284,7 +284,9 @@ function SettingsBody() {
           </div>
         </div>
       )}
-      <p class="faint tiny center" style="margin:0">GlowStudio 2.0</p>
+      <p class="faint tiny center" style="margin:0">
+        GlowStudio 2.0 · <a href="privacidade.html" target="_blank" rel="noopener">Política de privacidade</a>
+      </p>
     </div>
   );
 }
